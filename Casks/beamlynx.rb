@@ -3,11 +3,11 @@
 # Homebrew on Linux does not install GUI .app bundles this way, so this file
 # has no bearing on the Arch/AUR path (see packaging/aur/PKGBUILD).
 cask "beamlynx" do
-  version "0.37.1"
+  version "0.37.2"
   # `brew bump-cask-pr` (or a hand run of `shasum -a 256`) recomputes this
   # against the real dmg -- update this by hand per release until the tap
   # repo's bump automation exists.
-  sha256 "2a5c4dcefb4058af7fdc761664618350b5671b12274974c3fcc73961cdbde518"
+  sha256 "ee8b58c01114aa0c8bccb64a5e0636f4408d8200dff30dbf348dfb58dbb1533a"
 
   url "https://github.com/beamlynx/beamlynx-desktop/releases/download/#{version}/beamlynx-#{version}.dmg"
   name "Beamlynx"
